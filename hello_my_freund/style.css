@@ -1,0 +1,22 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: gainsboro;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.message-container {
+  background-color: white;
+  border-radius: 12px;
+  padding: 20px 40px;
+  box-shadow: 0 10px 25px gray;
+}
+
+.message-text {
+  color: green;
+  font-size: 24px;
+  text-align: center;
+}
